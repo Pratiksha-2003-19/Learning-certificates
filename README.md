@@ -33,7 +33,7 @@ This repository contains my certification and learning outcomes from completing 
 ## Certification Details
 
 * **Course:** Java Full Stack Development
-* **Mode:** Online / Offline Training
+* **Mode:** Offline Training
 * **Status:** Completed
 
 ## Outcome
